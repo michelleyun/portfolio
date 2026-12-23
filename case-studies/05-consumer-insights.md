@@ -4,7 +4,7 @@
 
 - **Tag:** Consumer insights
 - **Company:** Amobee
-- **Role:** Analyst, Advanced Insights and Data
+- **Role:** Analyst, Advanced Insights & Data
 - **Deliverable:** Client-facing research presentations
 
 ## At a glance
