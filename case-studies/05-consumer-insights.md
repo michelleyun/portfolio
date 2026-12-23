@@ -3,8 +3,8 @@
 *Using consumer research to help brands identify audience opportunities and inform marketing strategy.*
 
 - **Tag:** Consumer insights
-- **Company:** Nexxen
-- **Role:** Analyst, Advanced Insights & Data
+- **Company:** Amobee
+- **Role:** Analyst, Advanced Insights and Data
 - **Deliverable:** Client-facing research presentations
 
 ## At a glance
@@ -14,7 +14,7 @@
 
 ## Context
 
-At Nexxen, my research supported both new business conversations and campaign planning. Sales used tailored research presentations to start conversations with prospects about their customers and market. For brand and agency teams planning a media buy, the research provided a basis for deciding which audiences to prioritize and why.
+At Amobee, my research supported both new business conversations and campaign planning. Sales used tailored research presentations to start conversations with prospects about their customers and market. For brand and agency teams planning a media buy, the research provided a basis for deciding which audiences to prioritize and why.
 
 ## Approach
 
