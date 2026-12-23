@@ -25,11 +25,11 @@ Seven years of experience across audience research, data analytics, and solution
 
 - **Integral Ad Science** · Solutions Engineer · 2025–present
 - **Nexxen** (formerly Amobee) · Solutions Engineer, Enterprise · 2021–2025
-- **Nexxen** (formerly Amobee) · Analyst, Advanced Insights & Data · 2019–2021
+- **Amobee** · Analyst, Advanced Insights & Data · 2019–2021
 
 **Independent:** Succession, go-to-market consultant · Michelle Yun Photography
 
-**Education:** Northwestern University, B.A. Communication Studies, concentration in Integrated Marketing Communications
+**Education & professional development:** Northwestern University, B.A. Communication Studies, concentration in Integrated Marketing Communications · Project Management Professional (PMP), Project Management Institute, in progress
 
 ## Photography
 
